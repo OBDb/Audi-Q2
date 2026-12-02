@@ -1,14 +1,14 @@
 command_id: 7E0.2211BD
 test_cases:
 - expected_values:
-    Q2_OIL_LEVEL_WARN: 1.19
+    Q2_EOT_ECM: 24.4
   response: 7E8056211BD0B9F
 - expected_values:
-    Q2_OIL_LEVEL_WARN: 1.328
+    Q2_EOT_ECM: 58.9
   response: 7E8056211BD0CF8
 - expected_values:
-    Q2_OIL_LEVEL_WARN: 1.332
+    Q2_EOT_ECM: 59.9
   response: 7E8056211BD0D02
 - expected_values:
-    Q2_OIL_LEVEL_WARN: 1.4884
+    Q2_EOT_ECM: 99
   response: 7E8056211BD0E89
