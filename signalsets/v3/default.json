@@ -2794,7 +2794,7 @@
   ]},
 { "hdr": "7E1", "cmd": {"22": "3841"}, "freq": 1, "dbgfilter": { "to": 2016, "years": [2019], "from": 2021 },
   "signals": [
-    {"id": "Q2_ODO_V1", "path": "Trips", "fmt": { "len": 32, "blsb": true, "max": 429496729.5, "div": 10, "unit": "kilometers" }, "name": "Odometer", "suggestedMetric": "odometer"}
+    {"id": "Q2_ODO_V1", "path": "Trips", "fmt": { "len": 32, "blsb": true, "max": 429496729.5, "div": 10, "unit": "kilometers" }, "name": "Odometer"}
   ]},
 { "hdr": "7E1", "cmd": {"22": "3887"}, "freq": 30, "dbgfilter": { "to": 2016, "years": [2019], "from": 2021 },
   "signals": [
